@@ -1,0 +1,319 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #700000;
+    color: white;
+    font-family: 'Cinzel', serif;
+    padding: 40px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #080000;
+    padding: 15px;
+    border: 5px solid #130000;
+    box-shadow: 0 0 30px black;
+}
+
+/* HEADER */
+.hero {
+    min-height: 280px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    overflow: hidden;
+    border: 1px solid #8b2929;
+
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.3), rgba(0,0,0,.75)),
+        url("banner.jpg") center/cover no-repeat,
+        linear-gradient(120deg, #a00000, #080000);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(0,0,0,.35)
+    );
+    pointer-events: none;
+}
+
+.hero-title,
+.navigation {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-title h1 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    font-size: clamp(35px, 6vw, 65px);
+    color: #e00000;
+    text-shadow: 3px 3px 5px black;
+}
+
+.hero-title p {
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 8px 15px;
+    background: rgba(80, 0, 0, .8);
+    border: 1px solid #a00000;
+    transition: .3s;
+}
+
+.navigation a:hover {
+    background: #e00000;
+    color: black;
+    transform: translateX(-5px);
+}
+
+/* NAME BAR */
+.name-bar {
+    background: #a00000;
+    padding: 12px 20px;
+    margin-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #f5cccc;
+}
+
+/* INTRODUCTION */
+.intro {
+    min-height: 220px;
+    margin-top: 15px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+
+    background:
+        radial-gradient(circle, #3c0000 1px, transparent 2px),
+        linear-gradient(110deg, #080000, #310000);
+    background-size: 22px 22px, cover;
+    border: 1px solid #410000;
+}
+
+.intro-title h2 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    color: #d00000;
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1;
+}
+
+.intro-title p {
+    margin-top: 15px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.intro-text h3 {
+    color: #e00000;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.intro-text p {
+    font-size: 11px;
+    line-height: 2;
+    color: #ddd;
+}
+
+/* CONTENT SECTIONS */
+.content-section {
+    padding: 30px;
+    margin-top: 15px;
+    background: linear-gradient(120deg, #160000, #280000);
+    border: 1px solid #4d0000;
+    transition: .3s;
+}
+
+.content-section:hover {
+    border-color: #c00000;
+}
+
+.content-section > h2 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    font-size: 35px;
+    color: #d00000;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #650000;
+    padding-bottom: 12px;
+}
+
+/* PROFILE */
+.profile-layout {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.profile-picture img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border: 3px solid #900000;
+    padding: 5px;
+    background: black;
+}
+
+.details {
+    flex: 1;
+}
+
+.details p {
+    padding: 10px 0;
+    font-size: 12px;
+    border-bottom: 1px solid #390000;
+}
+
+.details span,
+.info-card span {
+    color: #e00000;
+    font-weight: bold;
+}
+
+/* CARDS */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.info-card {
+    background: rgba(0, 0, 0, .5);
+    border: 1px solid #560000;
+    padding: 22px;
+    transition: .3s;
+}
+
+.info-card:hover {
+    background: #420000;
+    border-color: #e00000;
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    color: #d00000;
+    font-size: 16px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.info-card p {
+    color: #ccc;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 15px;
+    padding: 35px;
+    text-align: center;
+    background: #180000;
+    border-top: 2px solid #900000;
+}
+
+footer h2 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    color: #d00000;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #999;
+    font-size: 9px;
+    letter-spacing: 3px;
+    line-height: 2;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 8px;
+    }
+
+    .hero {
+        min-height: 300px;
+        padding: 20px;
+        flex-direction: column;
+        justify-content: space-around;
+        text-align: center;
+    }
+
+    .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 9px;
+    }
+
+    .name-bar {
+        flex-direction: column;
+        text-align: center;
+        font-size: 8px;
+    }
+
+    .intro {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .profile-layout {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-section {
+        padding: 20px;
+    }
+
+    .content-section > h2 {
+        font-size: 28px;
+    }
+}
